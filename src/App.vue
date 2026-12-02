@@ -4,6 +4,6 @@
 
 <template>
   <h1 class="text-3xl font-bold underline">
-    Hello, World!
+    Hello
   </h1>
 </template>
